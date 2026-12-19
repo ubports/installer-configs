@@ -94,11 +94,11 @@ operating_systems:
               files:
                 - url: "https://github.com/Nonta72/nothing-spacewar/releases/download/UT-24.02_v12/boot.img"
                   checksum:
-                    sum: "edab3d48c8d6847d82921c46e2fa59a9ae9b716d9d70c3ef1775c5ee1526e5da"
+                    sum: "ea4317d3b8ac6846e05160b66d93640a01e3622f5bb7c5cc1db2e3925d8bcbbb"
                     algorithm: "sha256"
                 - url: "https://github.com/Nonta72/nothing-spacewar/releases/download/UT-24.02_v12/vendor_boot.img"
                   checksum:
-                    sum: "5154479aa793b747e0cc2e649c84401af368a3d3aa50f8f795d3d8e1d81064d6"
+                    sum: "ba88d3c1a9a21d4a8989eee1c8142329540562b116107ee705931eb42fbab8b3"
                     algorithm: "sha256"
         condition:
           var: "bootstrap"
