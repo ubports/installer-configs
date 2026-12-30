@@ -1,7 +1,7 @@
 name: "Fairphone (Gen. 6)"
 codename: "FP6"
 formfactor: "phone"
-aliases: ["fp6"]
+aliases: ["fp6", "FP6_US"]
 doppelgangers: []
 user_actions:
   confirm_model:
